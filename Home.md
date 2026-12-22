@@ -1,5 +1,7 @@
 # GitRun Wiki
 
+## ATTENTION! This version is DEPRECATED and based on a older version.
+
 **Your self-hosted GitHub Actions runners, under your control.**
 
 This wiki documents GitRun <!-- gitrun-version:start -->1.8.21<!-- gitrun-version:end -->. Everything here was checked against the source tree of that version. Published packages are on [GitHub Releases](https://github.com/Vider06/GitRun/releases); a source version does not prove a signed release exists.
